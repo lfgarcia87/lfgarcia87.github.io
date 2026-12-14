@@ -5,10 +5,11 @@ project:
     - files/
 
 website:
+  title: "Luis Felipe García Castillo"
   navbar:
     right:
       - text: "CV"
-        href: "docs/cv.pdf"
+        href: "https://github.com/lfgarcia87/cv/blob/main/cv.pdf"
 
 format:
   html:
