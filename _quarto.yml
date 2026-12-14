@@ -9,7 +9,7 @@ website:
   navbar:
     right:
       - text: "CV"
-        href: "https://github.com/lfgarcia87/cv/blob/main/cv.pdf"
+        href: "files/cv.pdf"
 
 format:
   html:
