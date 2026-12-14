@@ -12,19 +12,47 @@ about:
     - icon: github
       text: GitHub
       href: https://github.com/lfgarcia87
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/lfgarciac/
 ---
 
 ## About
 
-Write two or three sentences about who you are, what you study, and what kinds of work interest you.
+Luis Felipe García is a PhD student in the Department of Political Science at the University of Houston, specializing in Comparative Politics and American Politics. His research focuses on judicial politics, legislative behavior, and Latin American politics, with a particular interest in interbranch relations. He holds a law degree from Pontificia Universidad Católica de Chile and an M.A. in Political Science from Universidad de Chile. Before beginning his doctoral studies, he worked as a teaching and research assistant at both institutions and held various professional positions in Chile’s public sector.
 
 ## Publications
 
-- Add a citation and a link to a paper here. If you do not have a publication yet, list a working paper or rename this section **Research**.
+- García Castillo, Luis Felipe, and Felipe Riquelme. 2019. “Derecho y Gestión de Aguas en el periodo 2006–2018. ¿Políticas de continuidad o cambio?” *Política. Revista de Ciencia Política* 57(1): 53–82.
+
+- Rivera Bravo, Daniela Pilar, Camilo del Río López, Luis Felipe García Castillo, Federico Arenas, and Fernando Godoy Soto. 2019. “Aguas y Ordenanzas Municipales en Chile. Diagnóstico Local de un Recurso Escaso en una Geografía Diversa.” *Ciudad y Territorio Estudios Territoriales* 51(200): 341–60.
+
+## Working Papers
+
+García, Luis Felipe. 2026. “Changing the Rules, Changing the Vote? Determinants of Senate Confirmation Voting After the Nuclear Option.”
 
 ## Teaching
 
-- Add a course, workshop, tutoring role, or teaching interest here.
+- **University of Houston** — Teaching Research Assistant, 2024–Present
+  - Spring 2025. Introduction to Latin American Politics (Professor Eduardo Alemán).
+  - Fall 2025. Introduction to Latin American Politics (Professor Eduardo Alemán).
+  - Fall 2025. Introduction to Comparative Politics (Professor Eduardo Alemán).
+  - Spring 2026. Introduction to Latin American Politics (Professor Eduardo Alemán).
+  - Spring 2026. Introduction to Comparative Politics (Professor Eduardo Alemán).
+  - Fall 2026. Introduction to Latin American Politics (Professor Eduardo Alemán).
+- **University of Chile** — Teaching , 2021–2023
+  - 2021-2023. Graduate Diploma in Political Analysis, 6th-11th version (Professor María Cristina Escudero)
+  - 2021-2023. Graduate Diploma in Political Strategies for Public Policies, 6th-9th version (Professor María Cristina Escudero)
+- **Pontificia Universidad Católica de Chile** — Teaching Assistant and Researcher, 2016–2019
+  - Spring 2016. Administrative Law II (Professor Alejandro Vergara)
+  - Fall 2017. Administrative Law I (Professor Alejandro Vergara)
+  - Fall 2017. Legal Theory and Sources of Law (Professor Alejandro Vergara)
+  - Spring 2017. Administrative Law II (Professor Alejandro Vergara)
+  - Fall 2018. Administrative Law I (Professor Alejandro Vergara)
+  - Fall 2018. Legal Theory and Sources of Law (Professor Alejandro Vergara)
+  - Spring 2018. Administrative Law II (Professor Alejandro Vergara)
+  - Fall 2019. Administrative Law I (Professor Alejandro Vergara)
+  - Fall 2019. Legal Theory and Sources of Law (Professor Alejandro Vergara)
 
 ## Working Papers
 
