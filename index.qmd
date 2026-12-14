@@ -3,7 +3,7 @@ title: "Luis Felipe García Castillo"
 subtitle: "Graduate student in political science"
 about:
   template: jolla
-  image: files/profile-placeholder.svg
+  image: files/IMG_20240916.jpg
   image-alt: "Placeholder profile picture"
   links:
     - icon: envelope
