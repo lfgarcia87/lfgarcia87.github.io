@@ -5,11 +5,10 @@ project:
     - files/
 
 website:
-  title: "Your Name"
   navbar:
     right:
       - text: "CV"
-        href: files/cv.pdf
+        href: "docs/cv.pdf"
 
 format:
   html:

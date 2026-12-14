@@ -1,14 +1,16 @@
 ---
 title: "Luis Felipe García Castillo"
-subtitle: "Graduate student in political science"
+subtitle: "PhD Student in Political Science | University of Houston"
+image: files/IMG_20240916.jpg
 about:
-  template: jolla
-  image: files/IMG_20240916.jpg
-  image-alt: "Placeholder profile picture"
+  template: trestles
+  image-shape: rounded
+  image-width: 15em
+  image-alt: "Luis Felipe García Castillo"
   links:
     - icon: envelope
       text: Email
-      href: lfgarcia87@cougarnet.uh.edu
+      href: "mailto:lfgarcia87@cougarnet.uh.edu"
     - icon: github
       text: GitHub
       href: https://github.com/lfgarcia87
@@ -29,7 +31,9 @@ Luis Felipe García is a PhD student in the Department of Political Science at t
 
 ## Working Papers
 
-García, Luis Felipe. 2026. “Changing the Rules, Changing the Vote? Determinants of Senate Confirmation Voting After the Nuclear Option.”
+- García, Luis Felipe. 2026. “Changing the Rules, Changing the Vote? Determinants of Senate Confirmation Voting after the Nuclear Option.”
+
+- García, Luis Felipe. 2026. “Generalization or Group Differentiation? Attitudes toward Venezuelan Migrants across Eight Latin American Countries.”
 
 ## Teaching
 
@@ -40,20 +44,16 @@ García, Luis Felipe. 2026. “Changing the Rules, Changing the Vote? Determinan
   - Spring 2026. Introduction to Latin American Politics (Professor Eduardo Alemán).
   - Spring 2026. Introduction to Comparative Politics (Professor Eduardo Alemán).
   - Fall 2026. Introduction to Latin American Politics (Professor Eduardo Alemán).
-- **University of Chile** — Teaching , 2021–2023
-  - 2021-2023. Graduate Diploma in Political Analysis, 6th-11th version (Professor María Cristina Escudero)
-  - 2021-2023. Graduate Diploma in Political Strategies for Public Policies, 6th-9th version (Professor María Cristina Escudero)
+- **University of Chile** — Teaching, 2021–2023
+  - 2021–2023. Graduate Diploma in Political Analysis, 6th–11th version (Professor María Cristina Escudero).
+  - 2021–2023. Graduate Diploma in Political Strategies for Public Policies, 6th–9th version (Professor María Cristina Escudero).
 - **Pontificia Universidad Católica de Chile** — Teaching Assistant and Researcher, 2016–2019
-  - Spring 2016. Administrative Law II (Professor Alejandro Vergara)
-  - Fall 2017. Administrative Law I (Professor Alejandro Vergara)
-  - Fall 2017. Legal Theory and Sources of Law (Professor Alejandro Vergara)
-  - Spring 2017. Administrative Law II (Professor Alejandro Vergara)
-  - Fall 2018. Administrative Law I (Professor Alejandro Vergara)
-  - Fall 2018. Legal Theory and Sources of Law (Professor Alejandro Vergara)
-  - Spring 2018. Administrative Law II (Professor Alejandro Vergara)
-  - Fall 2019. Administrative Law I (Professor Alejandro Vergara)
-  - Fall 2019. Legal Theory and Sources of Law (Professor Alejandro Vergara)
-
-## Working Papers
-
-- Add a working-paper title, coauthors, status, and a link to a draft when one is available.
+  - Spring 2016. Administrative Law II (Professor Alejandro Vergara).
+  - Fall 2017. Administrative Law I (Professor Alejandro Vergara).
+  - Fall 2017. Legal Theory and Sources of Law (Professor Alejandro Vergara).
+  - Spring 2017. Administrative Law II (Professor Alejandro Vergara).
+  - Fall 2018. Administrative Law I (Professor Alejandro Vergara).
+  - Fall 2018. Legal Theory and Sources of Law (Professor Alejandro Vergara).
+  - Spring 2018. Administrative Law II (Professor Alejandro Vergara).
+  - Fall 2019. Administrative Law I (Professor Alejandro Vergara).
+  - Fall 2019. Legal Theory and Sources of Law (Professor Alejandro Vergara).
